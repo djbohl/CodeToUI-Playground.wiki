@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-Welcome to the CodeToUI-Playground wiki!
-=======
 # CodeToUI Playground
 
 Write code to quickly build UI mockups and click-through prototypes, with a live
@@ -26,4 +23,3 @@ like Claude Code / Codex CLI) can edit directly.
 - Arcade/**pixel theme** with light/dark, a **color/gradient** tool, and a
   hatchable **pixel pet**.
 - **Exports**: self-contained playable HTML, code zip, PDF (more coming).
->>>>>>> 06219d1 (Add initial wiki pages)
